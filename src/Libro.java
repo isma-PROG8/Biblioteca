@@ -46,7 +46,7 @@ public class Libro {
 
     @Override
     public String toString() {
-      return  "El libro " + titulo + " del autor " + autor + " tiene " + numPaginas + " y nos quedan " + stock + " disponibles ";
+      return  "El libro " + titulo + " del autor " + autor + "con id "+id+ "  tiene " + numPaginas + " y nos quedan " + stock + " disponibles ";
 
     }
 }

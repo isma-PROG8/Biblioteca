@@ -41,6 +41,6 @@ public class Usuario {
     }
     @Override
     public String toString() {
-        return nombre+" con telefono "+telefono+" y correo "+email ;
+        return "Nombre "+nombre+" ,con id " +id+ " ,telefono "+telefono+" y correo "+email ;
     }
 }
